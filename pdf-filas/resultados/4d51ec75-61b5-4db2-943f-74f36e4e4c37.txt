@@ -1,0 +1,33 @@
+GUIA – PLANO DE NEGÓCIO
+Introdução
+ Contextualização do segmento escolhido
+ Pesquisa de Mercado
+ Sumário Executivo
+Plano de Marketing
+ Buyer Persona
+ Análise dos concorrentes e fornecedores
+ O restante é o recorte que vocês acharem necessário para cada projeto de
+acordo com a experiências na disciplina de marketing digital.
+Plano Estratégico
+ Missão
+ Visão
+ Análise SWOT
+ Definição de objetivos e metas SMART.
+Plano Operacional
+ Modelo de operação do negócio
+ Infraestrutura tecnológica e ferramentas
+ Segurança da informação e LGPD
+ Riscos operacionais
+Gestão de Pessoas
+ Estrutura organizacional e papéis
+ Dimensionamento e cronograma de contratação
+ Estrutura organizacional e papéis
+ Dimensionamento e cronograma de contratação
+Plano Financeiro
+ Orçamento do investimento inicial
+ Índice de Rentabilidade
+ Payback
+ VPL
+
+-- 1 of 1 --
+
